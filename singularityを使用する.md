@@ -1,9 +1,4 @@
----
-title: "遺伝研スパコンでApptainer (Singularity)を使用する"
-author: "ktetsufumi"
-date: "2023-02-10"
-format: html
----
+
 
 ## コンテナとは
 
@@ -16,8 +11,8 @@ https://hacknote.jp/archives/56650/<br>dockerコンテナのイメージ
 </figcaption>
 </a>
 </figure>
-✔　インストールが不要  
-✔　バージョンエラーに悩まされない
+✔　インストールが不要　　  
+✔　バージョンエラーに悩まされない　　
 
 ## 遺伝研スパコン内にあるsingularityファイルを使用する
 
