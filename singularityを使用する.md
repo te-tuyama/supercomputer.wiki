@@ -13,7 +13,7 @@ https://hacknote.jp/archives/56650/<br>dockerコンテナのイメージ
 ✔　インストールが不要　　  
 ✔　バージョンエラーに悩まされない　　
 
-## 遺伝研スパコン内にあるsingularityファイルを使用する
+## 遺伝研スパコン内のものを使用する
 
 Transdecoderを使ってみる。  
 (2023/02/10現在)   /usr/local/biotools/t/transdecoder:5.5.0--pl526_2 が存在するので、これを使う
