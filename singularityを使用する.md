@@ -13,7 +13,7 @@ https://hacknote.jp/archives/56650/<br>dockerコンテナのイメージ
 ✔　インストールが不要　　  
 ✔　バージョンエラーに悩まされない　　
 
-## 遺伝研スパコン内のものを使用する
+## 遺伝研スパコン内のもの
 
 Transdecoderを使ってみる。  
 (2023/02/10現在)   /usr/local/biotools/t/transdecoder:5.5.0--pl526_2 が存在するので、これを使う
@@ -26,7 +26,7 @@ singularity exec -e /usr/local/biotools/t/transdecoder:5.5.0--pl526_2 \
 TransDecoder.LongOrfs -t sample.fasta
 ```
 
-## dockerhubからsingularityファイルを作成して使用する
+## dockerhubから
 
 BUSCOを使ってみる  　　
 最新のdockerコンテナを見つける    
