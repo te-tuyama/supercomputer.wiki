@@ -4,6 +4,11 @@ https://qiita.com/takuyanin/items/18590600d077df707923
 
 # 可能性1.権限がついていない
 
+パーミッションの確認
+
+![image](https://user-images.githubusercontent.com/66586471/226251903-8ff89f0a-c2e6-4c74-9aed-aac41d686f9a.png)
+
+
 chmodコマンドで権限を変更する
 
 https://qiita.com/shisama/items/5f4c4fa768642aad9e06
