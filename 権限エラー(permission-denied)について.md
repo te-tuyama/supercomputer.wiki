@@ -1,3 +1,5 @@
+遺伝研スパコンをつかってるとよくpermission deniedというエラーメッセージが出てきます。
+
 # permissionとは
 
 https://qiita.com/takuyanin/items/18590600d077df707923
@@ -36,7 +38,9 @@ chmod オーナー/グループ/他ユーザー ファイル名
 chmod 755 pra.txt
 ```
 
-# 可能性2.どこかでrootユーザーの権限を使用している
+# 可能性2.どこかでrootユーザーに関わるコマンドを使っている
+
+遺伝研スパコンではrootユーザー権限でコマンドを実行できない。
 
 解決法：原因となる部分を見つけて変更する/諦めてdockerやsingularityを使う
 
