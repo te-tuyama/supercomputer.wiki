@@ -6,9 +6,12 @@ https://www.htslib.org/doc/sam.html
 
 samtoolsを使おう。
 
-## samtools sort
+## 機能一覧
+
+https://cell-innovation.nig.ac.jp/SurfWiki/SAMtools.html
+
+## よく使うコマンド : samtools sort
 
 http://www.htslib.org/doc/samtools-sort.html
 
-
-
+HISAT2の出力がSAM形式で、そのままはファイルサイズが大きすぎるのでBAMに変換。
